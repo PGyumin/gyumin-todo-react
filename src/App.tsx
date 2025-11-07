@@ -11,11 +11,9 @@ export default function App() {
   const handleAdd = (text: string) => {
     setTodos(prev => [...prev, { id: nextId.current++, text, done: false }])
   }
-
   const handleToggle = (id: number) => {
     setTodos(prev => prev.map(t => t.id === id ? { ...t, done: !t.done } : t))
   }
-
   const handleRemove = (id: number) => {
     setTodos(prev => prev.filter(t => t.id !== id))
   }
